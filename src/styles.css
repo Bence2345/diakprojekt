@@ -1,0 +1,238 @@
+:root {
+  --bg-main: #ebe7df;
+  --bar-bg: #4b2d16;
+  --bar-bg-2: #2d180c;
+  --card-bg: #efe4db;
+  --card-border: #b98c69;
+  --text-main: #1d2d44;
+  --text-muted: #6f7c8c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+  min-height: 520px;
+  background-image: url('../fejlec_vagott.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.hero-overlay-box {
+  width: min(860px, 92%);
+  background: rgba(54, 35, 21, 0.45);
+  border-radius: 12px;
+  padding: 28px 32px;
+  color: #fff;
+}
+
+.hero-overlay-box h1 {
+  margin: 0 0 6px 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+}
+
+.hero-subtitle {
+  margin-bottom: 18px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1.1rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-hero {
+  border-width: 2px;
+}
+
+.home-section {
+  padding: 28px 0 56px;
+}
+
+.cards-wrapper {
+  max-width: 1240px;
+}
+
+.feature-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+}
+
+.card-body-custom {
+  padding: 28px 22px;
+}
+
+.card-body-custom h2 {
+  color: #1463ff;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.card-body-custom p {
+  color: #8190a0;
+  font-size: 1.1rem;
+  margin-bottom: 22px;
+}
+
+.topbar {
+  background: linear-gradient(90deg, var(--bar-bg-2), var(--bar-bg));
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.nav-width,
+.content-width,
+.form-page-width {
+  max-width: 1240px;
+}
+
+.brand-text,
+.brand-text:hover,
+.brand-text:focus {
+  color: #fff;
+  font-weight: 500;
+  font-size: 1.9rem;
+  text-decoration: none;
+}
+
+.nav-custom {
+  color: #d8c6b7;
+  font-size: 1.2rem;
+}
+
+.nav-custom:hover,
+.nav-custom:focus {
+  color: #fff;
+}
+
+.active-link {
+  color: #ffffff !important;
+  font-weight: 700;
+}
+
+.page-wrap {
+  padding: 34px 0 60px;
+}
+
+.page-title {
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.page-intro {
+  color: #67809a;
+  font-size: 1.15rem;
+  margin-bottom: 26px;
+}
+
+.custom-table-wrap {
+  background: transparent;
+}
+
+.custom-table thead th {
+  background-color: #4a2f17;
+  color: #d0ecff;
+  border-color: #f2eee9;
+  text-align: center;
+  font-size: 1.15rem;
+  padding: 14px 10px;
+}
+
+.custom-table tbody td {
+  background: rgba(255,255,255,0.15);
+  border-color: #dde2e7;
+  font-size: 1.1rem;
+  padding: 16px 10px;
+}
+
+.custom-table tbody tr:nth-child(odd) td {
+  background: rgba(60, 80, 100, 0.07);
+}
+
+.custom-alert {
+  margin-top: 22px;
+  border-color: #9fd0e6;
+  background: #c7eefb;
+  color: #0f526b;
+  font-size: 1.1rem;
+  padding: 18px 20px;
+}
+
+.form-panel {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.form-label-custom {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.input-custom {
+  min-height: 52px;
+  font-size: 1.1rem;
+}
+
+.full-btn {
+  width: 100%;
+  min-height: 52px;
+  font-size: 1.2rem;
+}
+
+.navbar-toggler {
+  border-color: rgba(255,255,255,0.35);
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+@media (max-width: 992px) {
+  .hero {
+    min-height: 420px;
+  }
+
+  .hero-overlay-box {
+    width: 100%;
+    padding: 24px;
+  }
+
+  .brand-text {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .page-wrap,
+  .home-section {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .card-body-custom h2 {
+    font-size: 1.6rem;
+  }
+
+  .nav-custom {
+    padding-left: 0;
+  }
+}
